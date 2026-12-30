@@ -1,0 +1,333 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+body {
+    background: #e8e8e8;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #111;
+
+    line-height: 1.25;
+
+    padding: 20px;
+}
+
+
+/* =========================================
+   A4 RESUME
+========================================= */
+
+
+.resume {
+    width: 210mm;
+    /* min-height: 200mm; */
+    height: auto;
+
+    margin: 0 auto;
+    padding: 10mm 14mm;
+
+    background: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    text-align: center;
+
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 29px;
+
+    margin-bottom: 3px;
+}
+
+.title {
+    font-size: 15px;
+
+    font-weight: 600;
+
+    margin-bottom: 7px;
+}
+
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 9px;
+
+    font-size: 11.5px;
+}
+
+.contact a {
+    color: #111;
+
+    text-decoration: none;
+}
+
+.contact i {
+    margin-right: 3px;
+}
+
+
+/* =========================================
+   SOCIAL LINKS
+========================================= */
+
+.social-links {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    margin-top: 5px;
+}
+
+.social-links a {
+    color: #111;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.social-links i {
+    margin-right: 3px;
+
+    font-size: 14px;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+section {
+    margin-top: 15px;
+}
+
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 17px;
+
+    margin-bottom: 4px;
+
+    padding-bottom: 2px;
+
+    border-bottom: 1px solid #222;
+}
+
+p {
+    font-size: 11.5px;
+    line-height: 1.5;
+    margin-bottom: 2px;
+}
+
+
+/* =========================================
+   EDUCATION
+========================================= */
+
+.row {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    font-size: 12.5px;
+}
+
+.institution {
+    font-size: 11.5px;
+
+    font-style: italic;
+
+    margin: 2px 0;
+}
+
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.skills p {
+    font-size: 11.5px;
+
+    margin-bottom: 2px;
+}
+
+.skills strong {
+    font-weight: 700;
+}
+
+
+/* =========================================
+   PROJECTS
+========================================= */
+
+.project {
+    margin-bottom: 10px;
+}
+
+.project h3 {
+    font-size: 12.5px;
+
+    margin-bottom: 3px;
+}
+
+.project h3 span {
+    font-weight: normal;
+}
+
+.project ul {
+    padding-left: 16px;
+}
+
+.project li {
+    font-size: 11.5px;
+
+    margin-bottom: 4px;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================
+   CERTIFICATES
+========================================= */
+
+.certificate {
+    display: flex;
+
+    gap: 25px;
+
+    font-size: 11.5px;
+}
+
+.certificate div {
+    flex: 1;
+}
+
+
+
+
+/* =========================================
+   PRINT SETTINGS
+========================================= */
+
+@media print {
+
+    @page {
+        size: A4;
+
+        margin: 0;
+    }
+
+    html,
+    body {
+        width: 210mm;
+        height: 297mm;
+
+        margin: 0;
+
+        padding: 0;
+
+        background: white;
+    }
+
+    .resume {
+        width: 210mm;
+        height: 297mm;
+
+        margin: 0;
+
+        padding: 11mm 14mm;
+
+        box-shadow: none;
+
+        overflow: hidden;
+    }
+
+    /*
+       Keep links looking like normal
+       resume text in the PDF.
+    */
+
+    a {
+        color: #111;
+
+        text-decoration: none;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media screen and (max-width: 800px) {
+
+    body {
+        padding: 0;
+    }
+
+    .resume {
+        width: 100%;
+        height: auto;
+
+        min-height: 100vh;
+
+        padding: 25px;
+
+        box-shadow: none;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+
+    .certificate {
+        flex-direction: column;
+
+        gap: 7px;
+    }
+
+}
